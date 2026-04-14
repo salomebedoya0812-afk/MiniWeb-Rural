@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<!--
+    Esta línea indica que el documento usa HTML5.
+    Ayuda al navegador a interpretar correctamente la página.
+-->
+
+<html lang="es">
+<!--
+    Aquí inicia el documento HTML.
+    lang="es" indica que el contenido principal está en español.
+-->
+
+<head>
+    <!--
+        En el head van configuraciones generales de la página.
+    -->
+
+    <meta charset="UTF-8">
+    <!--
+        Permite mostrar bien tildes, ñ y otros caracteres especiales.
+    -->
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!--
+        Esta línea es muy importante para que la página se adapte
+        correctamente a celular, tableta y computador.
+    -->
+
+    <title>Sitio web rural</title>
+    <!--
+        Este título aparece en la pestaña del navegador.
+    -->
+
+    <link rel="stylesheet" href="estilos.css">
+    <!--
+        Aquí conectamos el archivo HTML con el archivo CSS.
+        Gracias a esto, los estilos de estilos.css se aplican a la página.
+    -->
+</head>
+
+<body>
+    <!--
+        Dentro del body va todo lo que el usuario ve en pantalla.
+    -->
+
+    <header class="encabezado">
+        <!--
+            header representa la parte superior de la página.
+        -->
+        <h1>Mi primer sitio web rural</h1>
+        <p>Noticias, comunidad y contacto para nuestra vereda</p>
+    </header>
+
+    <nav class="menu">
+        <!--
+            nav se usa para crear un menú de navegación.
+            Los enlaces llevan a distintas secciones de la misma página.
+        -->
+        <a href="#inicio">Inicio</a>
+        <a href="#noticias">Noticias</a>
+        <a href="#contacto">Contacto</a>
+    </nav>
+
+    <main class="contenedor">
+        <!--
+            main agrupa el contenido principal de la página.
+        -->
+
+        <section id="inicio" class="tarjeta">
+            <!--
+                Esta primera sección sirve como bienvenida.
+            -->
+            <h2>Bienvenidos</h2>
+            <p id="mensajeBienvenida">
+                Aquí conocerás información importante sobre nuestra comunidad rural.
+            </p>
+
+            <button id="btnBienvenida">Mostrar saludo</button>
+            <!--
+                Este botón será controlado con JavaScript.
+                Al hacer clic, mostrará un mensaje.
+            -->
+        </section>
+
+        <section id="noticias" class="tarjeta">
+            <!--
+                Esta sección cumple con el requisito de incluir noticias.
+            -->
+            <h2>Noticias de la comunidad</h2>
+
+            <article class="noticia">
+                <h3>Feria agrícola comunitaria</h3>
+                <p>
+                    Este sábado se realizará una feria agrícola donde los productores
+                    locales podrán mostrar sus cultivos y productos.
+                </p>
+            </article>
+
+            <article class="noticia">
+                <h3>Jornada de limpieza de la quebrada</h3>
+                <p>
+                    Los estudiantes y familias de la vereda participarán en una jornada
+                    de cuidado ambiental para proteger nuestras fuentes de agua.
+                </p>
+            </article>
+
+            <article class="noticia">
+                <h3>Taller de tecnología rural</h3>
+                <p>
+                    Se realizará un encuentro para aprender cómo usar herramientas
+                    digitales en proyectos escolares y comunitarios.
+                </p>
+            </article>
+        </section>
+
+        <section id="contacto" class="tarjeta">
+            <!--
+                Esta sección incluye el formulario de contacto.
+            -->
+            <h2>Formulario de contacto</h2>
+
+            <form id="formularioContacto">
+                <!--
+                    Este formulario será validado con JavaScript.
+                -->
+
+                <label for="nombre">Nombre:</label>
+                <input type="text" id="nombre" placeholder="Escribe tu nombre">
+
+                <label for="correo">Correo:</label>
+                <input type="email" id="correo" placeholder="Escribe tu correo">
+
+                <label for="mensaje">Mensaje:</label>
+                <textarea id="mensaje" rows="5" placeholder="Escribe tu mensaje"></textarea>
+
+                <button type="submit">Enviar</button>
+            </form>
+
+            <p id="respuestaFormulario"></p>
+            <!--
+                Aquí aparecerán los mensajes de validación o confirmación.
+            -->
+        </section>
+    </main>
+
+    <footer class="pie">
+        <!--
+            footer representa la parte final de la página.
+        -->
+        <p>Proyecto académico - Sitio web rural</p>
+    </footer>
+
+    <script src="funciones.js"></script>
+    <!--
+        Aquí conectamos el archivo JavaScript.
+        Se deja al final para que primero cargue el HTML.
+    -->
+</body>
+</html>

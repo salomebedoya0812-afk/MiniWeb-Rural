@@ -1,0 +1,177 @@
+/*
+    El selector universal aplica reglas a todos los elementos.
+    Se usa para empezar con una base ordenada.
+*/
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/*
+    body controla el estilo general de la página.
+*/
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f1e8;
+    color: #2c2c2c;
+    line-height: 1.6;
+}
+
+/*
+    Estilos del encabezado principal.
+*/
+.encabezado {
+    background-color: #4f772d;
+    color: white;
+    text-align: center;
+    padding: 30px 20px;
+}
+
+/*
+    Menú principal.
+*/
+.menu {
+    background-color: #31572c;
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    padding: 15px;
+    flex-wrap: wrap;
+}
+
+/*
+    Enlaces del menú.
+*/
+.menu a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+/*
+    Efecto visual cuando el usuario pasa el mouse por encima.
+*/
+.menu a:hover {
+    text-decoration: underline;
+}
+
+/*
+    Contenedor principal del contenido.
+*/
+.contenedor {
+    width: 90%;
+    max-width: 1000px;
+    margin: 30px auto;
+    display: grid;
+    gap: 20px;
+}
+
+/*
+    Estilo tipo tarjeta para las secciones.
+*/
+.tarjeta {
+    background-color: white;
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+}
+
+/*
+    Espacio debajo de los subtítulos.
+*/
+.tarjeta h2 {
+    margin-bottom: 12px;
+    color: #31572c;
+}
+
+/*
+    Estilo para cada noticia.
+*/
+.noticia {
+    margin-top: 15px;
+    padding: 12px;
+    background-color: #f9f7f1;
+    border-left: 5px solid #90a955;
+    border-radius: 8px;
+}
+
+/*
+    Botones de la página.
+*/
+button {
+    background-color: #4f772d;
+    color: white;
+    border: none;
+    padding: 12px 18px;
+    margin-top: 15px;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+/*
+    Cambio visual cuando el mouse pasa sobre el botón.
+*/
+button:hover {
+    background-color: #31572c;
+}
+
+/*
+    Formulario organizado en columna.
+*/
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    margin-top: 10px;
+}
+
+/*
+    Estilo para campos de texto y área de mensaje.
+*/
+input,
+textarea {
+    padding: 10px;
+    border: 1px solid #cfcfcf;
+    border-radius: 8px;
+    font-size: 16px;
+}
+
+/*
+    Mensaje de respuesta del formulario.
+*/
+#respuestaFormulario {
+    margin-top: 12px;
+    font-weight: bold;
+}
+
+/*
+    Pie de página.
+*/
+.pie {
+    background-color: #31572c;
+    color: white;
+    text-align: center;
+    padding: 18px;
+    margin-top: 30px;
+}
+
+/*
+    Media query:
+    Estas reglas se activan cuando la pantalla es pequeña.
+    Sirven para mejorar la visualización en celular y tableta.
+*/
+@media (max-width: 768px) {
+    .encabezado h1 {
+        font-size: 24px;
+    }
+
+    .menu {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .contenedor {
+        width: 95%;
+    }
+}
